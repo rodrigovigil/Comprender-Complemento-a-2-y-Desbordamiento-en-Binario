@@ -1,0 +1,8 @@
+{
+  "name": "Herramientas de conversion Complemento a Dos",
+  "description": "Preguntas interactivas y herramientas de conversión paso a paso sobre representación de números negativos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
